@@ -1,0 +1,2 @@
+Go is simple. Go is fast!
+Simple is better than complex, and Go is fun.
