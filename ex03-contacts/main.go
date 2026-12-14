@@ -17,6 +17,10 @@ func main() {
 		fmt.Print(">")
 		if !scanner.Scan() {
 			fmt.Println()
+			if err := scanner.Err(); err != nil {
+				fmt.Fprintln(os.Stderr, "读取输入失败："+err.Error())
+				os.Exit(1)
+			}
 			break
 		}
 
