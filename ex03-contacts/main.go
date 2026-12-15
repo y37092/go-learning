@@ -85,7 +85,7 @@ func main() {
 			return
 
 		default:
-			fmt.Fprintln(os.Stderr, "错误：未知命令"+parts[0])
+			fmt.Fprintln(os.Stderr, "错误：未知命令 "+parts[0])
 		}
 	}
 }

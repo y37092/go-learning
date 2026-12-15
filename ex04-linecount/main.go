@@ -30,7 +30,7 @@ func countLines(path string) (int, error) {
 
 func main() {
 	if len(os.Args) < 2 {
-		fmt.Fprintln(os.Stderr, "用法：linecount <文件>")
+		fmt.Fprintln(os.Stderr, "用法：linecount <文件>...")
 		os.Exit(1)
 	}
 

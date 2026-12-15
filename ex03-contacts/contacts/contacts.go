@@ -20,7 +20,7 @@ func New() *Book {
 
 func (b *Book) Add(name, phone string) error {
 	if _, ok := b.items[name]; ok {
-		return fmt.Errorf("%s已存在", name)
+		return fmt.Errorf("%s 已存在", name)
 	}
 	b.items[name] = Contact{Name: name, Phone: phone}
 	return nil
