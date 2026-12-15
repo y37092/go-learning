@@ -1,3 +1,6 @@
+// 命令行计算器
+// 用法：
+// go run . <数字> <运算符> <数字>
 package main
 
 import (
@@ -7,11 +10,13 @@ import (
 )
 
 func main() {
+	// 程序需要接收三个参数：第一个数字、运算符、第二个数字。
 	if len(os.Args) != 4 {
 		fmt.Fprintln(os.Stderr, "用法：calc <数字> <运算符> <数字>")
 		os.Exit(1)
 	}
 
+	// os.Args[0] 是程序名，因此从下标 1 开始读取用户参数。
 	arg1 := os.Args[1]
 	op := os.Args[2]
 	arg2 := os.Args[3]
