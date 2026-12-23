@@ -1,6 +1,6 @@
 # go-learning
 
-这是一个用于学习 Go 语言基础知识的练习仓库，包含八个循序渐进的命令行练习，以及一个最初的 [Hello World](hello/) 示例。
+这是一个用于学习 Go 语言基础知识的练习仓库，包含九个循序渐进的命令行练习，以及一个最初的 [Hello World](hello/) 示例。
 
 ## 练习目录
 
@@ -11,9 +11,10 @@
 | 练习 3 | 通讯录        | [练习 3 通讯录](ex03-contacts/)                 | `struct`、方法、包拆分、指针接收者、`map`    |
 | 练习 4 | 行数统计      | [练习 4 行数统计](ex04-linecount/)              | 文件操作、`bufio.Scanner`、`defer`、错误包装 |
 | 练习 5 | 图形接口      | [练习 5 图形接口](ex05-shapes/)                 | `interface`、方法集、类型断言、多态          |
-| 练习 6 | 并发下载      | [练习 6 并发下载](ex06-download/)               | goroutine、`sync.WaitGroup`、`time.Duration` |
+| 练习 6 | 并发下载      | [练习 6 并发下载](ex06-download/)               | goroutine、`sync.WaitGroup`、`context` 超时  |
 | 练习 7 | 生产者-消费者 | [练习 7 生产者-消费者](ex07-producer-consumer/) | `channel`、`range` 与 `close`、单向 channel  |
 | 练习 8 | 并发计数器    | [练习 8 并发计数器](ex08-counter/)              | 竞态条件、`sync.Mutex`、`channel`、`-race`   |
+| 练习 9 | 协程泄漏      | [练习 9 协程泄漏](ex09-leak/)                   | goroutine 泄漏、缓冲 channel、`context` 超时 |
 
 ## 怎么运行
 
