@@ -1,6 +1,8 @@
 // 并发计数器：对比存在竞态条件、使用 Mutex 和使用 Channel 三种实现
+//
 // 用法：
-// go run . [racy|mutex|channel]
+//
+//	go run . [racy|mutex|channel]
 package main
 
 import (

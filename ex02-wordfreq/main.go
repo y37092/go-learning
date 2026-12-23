@@ -1,6 +1,8 @@
 // 词频统计
+//
 // 用法：
-// go run . [数量]
+//
+//	go run . [数量]
 package main
 
 import (

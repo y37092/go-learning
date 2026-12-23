@@ -1,6 +1,8 @@
 // 利用Shape接口计算图形的周长和面积
+//
 // 用法：
-// go run .
+//
+//	go run .
 package main
 
 import (

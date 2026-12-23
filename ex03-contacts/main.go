@@ -1,6 +1,8 @@
 // 通讯录 可增删查改通讯录信息
+//
 // 用法：
-// go run .
+//
+//	go run .
 package main
 
 import (

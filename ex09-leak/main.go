@@ -1,6 +1,8 @@
 // 演示 goroutine 泄漏：对比超时后 goroutine 永远阻塞的版本与修复后的版本
+//
 // 用法：
-// go run . [leak|fixed]
+//
+//	go run . [leak|fixed]
 package main
 
 import (
@@ -140,5 +142,8 @@ func main() {
 	// 等待所有查询的休眠时间都结束，再观察是否有 goroutine 没有退出。
 	time.Sleep(observeDelay)
 
-	fmt.Printf("等 200ms 后: %d 个 goroutine\n", runtime.NumGoroutine())
+	fmt.Printf("等 %s 后：%d 个 goroutine\n",
+		observeDelay,
+		runtime.NumGoroutine(),
+	)
 }

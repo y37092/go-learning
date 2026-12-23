@@ -1,6 +1,8 @@
 // 行数统计 传入.txt文件，统计其中的行数
+//
 // 用法：
-// go run . <文件>...
+//
+//	go run . <文件>...
 package main
 
 import (

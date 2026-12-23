@@ -1,6 +1,8 @@
 // 生产者-消费者模式：一个生产者发送数字，三个消费者并发计算平方，main 汇总结果
+//
 // 用法：
-// go run .
+//
+//	go run .
 package main
 
 import (

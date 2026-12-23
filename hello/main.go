@@ -1,6 +1,8 @@
 // 最初的 Hello World 示例，用于确认 Go 环境可以正常运行
+//
 // 用法：
-// go run .
+//
+//	go run .
 package main
 
 import "fmt"

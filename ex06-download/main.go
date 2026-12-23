@@ -1,6 +1,8 @@
 // 模拟并发下载文件，使用 context 控制整体超时，超时后取消未完成的下载
+//
 // 用法：
-// go run .
+//
+//	go run .
 package main
 
 import (
